@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Service Motor</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 12px; }
+        label { display: block; margin-bottom: 4px; font-weight: bold; }
+        input[type="text"], input[type="number"], select { width: 320px; padding: 6px; }
+        button { padding: 8px 14px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Formulir Service Motor</h2>
+    <a href="index.php">&laquo; Kembali ke Data Service Motor</a>
+    <br><br>
+
+    <form action="simpan_service.php" method="POST">
+        <div class="form-group">
+            <label for="nama_pelanggan">Nama Pelanggan</label>
+            <input type="text" id="nama_pelanggan" name="nama_pelanggan" required>
+        </div>
+        <div class="form-group">
+            <label for="jenis_motor">Jenis / Merk Motor</label>
+            <input type="text" id="jenis_motor" name="jenis_motor" placeholder="Contoh: Honda Vario 125" required>
+        </div>
+        <div class="form-group">
+            <label for="keluhan">Keluhan / Jenis Service</label>
+            <select id="keluhan" name="keluhan" required>
+                <option value="">-- Pilih Layanan --</option>
+                <option value="Ganti Oli">Ganti Oli</option>
+                <option value="Service Ringan">Service Ringan</option>
+                <option value="Service Lengkap / Turun Mesin">Service Lengkap / Turun Mesin</option>
+                <option value="Ganti Sparepart">Ganti Sparepart</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="biaya">Perkiraan Biaya (Rp)</label>
+            <input type="number" id="biaya" name="biaya" required>
+        </div>
+        <button type="submit">Simpan Data</button>
+    </form>
+</body>
+</html>

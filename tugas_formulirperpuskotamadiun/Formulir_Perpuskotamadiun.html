@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Anggota Perpustakaan Kota Madiun</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 12px; }
+        label { display: block; margin-bottom: 4px; font-weight: bold; }
+        input[type="text"], select { width: 300px; padding: 6px; }
+        button { padding: 8px 14px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Formulir Pendaftaran Anggota</h2>
+    <h3>Perpustakaan Kota Madiun</h3>
+    <a href="index.php">&laquo; Kembali ke Data Anggota</a>
+    <br><br>
+
+    <form action="simpan_perpus.php" method="POST">
+        <div class="form-group">
+            <label for="no_anggota">No. Anggota</label>
+            <input type="text" id="no_anggota" name="no_anggota" required>
+        </div>
+        <div class="form-group">
+            <label for="nama">Nama</label>
+            <input type="text" id="nama" name="nama" required>
+        </div>
+        <div class="form-group">
+            <label for="alamat">Alamat</label>
+            <input type="text" id="alamat" name="alamat" required>
+        </div>
+        <div class="form-group">
+            <label for="jenis_keanggotaan">Jenis Keanggotaan</label>
+            <select id="jenis_keanggotaan" name="jenis_keanggotaan" required>
+                <option value="">-- Pilih Jenis Keanggotaan --</option>
+                <option value="Pelajar/Mahasiswa">Pelajar/Mahasiswa</option>
+                <option value="Umum">Umum</option>
+            </select>
+        </div>
+        <button type="submit">Simpan</button>
+    </form>
+</body>
+</html>

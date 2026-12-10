@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulir Pendaftaran Klinik Sehat</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .form-group { margin-bottom: 12px; }
+        label { display: block; margin-bottom: 4px; font-weight: bold; }
+        input[type="text"], input[type="number"], select { width: 320px; padding: 6px; }
+        button { padding: 8px 14px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h2>Formulir Pendaftaran Pasien</h2>
+    <h3>Klinik Sehat</h3>
+    <a href="index.php">&laquo; Kembali ke Data Pasien</a>
+    <br><br>
+
+    <form action="simpan_klinik.php" method="POST">
+        <div class="form-group">
+            <label for="nama_pasien">Nama Pasien</label>
+            <input type="text" id="nama_pasien" name="nama_pasien" required>
+        </div>
+        <div class="form-group">
+            <label for="umur">Umur (Tahun)</label>
+            <input type="number" id="umur" name="umur" required>
+        </div>
+        <div class="form-group">
+            <label for="poli">Poli Tujuan</label>
+            <select id="poli" name="poli" required>
+                <option value="">-- Pilih Poli --</option>
+                <option value="Poli Umum">Poli Umum</option>
+                <option value="Poli Gigi">Poli Gigi</option>
+                <option value="Poli Anak">Poli Anak</option>
+                <option value="Poli KIA / Kandungan">Poli KIA / Kandungan</option>
+            </select>
+        </div>
+        <div class="form-group">
+            <label for="keluhan">Keluhan</label>
+            <input type="text" id="keluhan" name="keluhan" placeholder="Contoh: Demam, batuk, sakit gigi" required>
+        </div>
+        <button type="submit">Simpan Data</button>
+    </form>
+</body>
+</html>
